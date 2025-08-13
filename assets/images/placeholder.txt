@@ -1,0 +1,33 @@
+PLACEHOLDER IMAGES INFORMATION
+
+This theme is currently using placeholder images from https://picsum.photos/
+
+The following placeholder images are used with these dimensions:
+
+Hero/Carousel Images:
+- Hero carousel slides: 1920x800 (random=1, random=2, random=3)
+- Page/post hero backgrounds: 1920x600 (random=20, random=21, random=22)
+
+About Section:
+- About image: 800x600 (random=4)
+- About story: 800x600 (random=23)
+- About mission: 800x600 (random=24)
+
+Services Section:
+- Service images: 600x400 (random=5 through random=10)
+
+Works/Projects Section:
+- Work/project images: 600x500 (random=11 through random=16)
+
+Team Section:
+- Team member images: 400x500 (random=25 through random=28)
+
+Testimonials Section:
+- Testimonial profile images: 200x200 (random=17 through random=19)
+
+To replace these placeholder images with actual images:
+1. Create images with the dimensions listed above
+2. Update the image URLs in the respective template files
+3. Or place the images in the assets/images directory and update the code to use local files
+
+Note: The random parameter ensures each placeholder image is different.
